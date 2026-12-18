@@ -1,0 +1,6 @@
+{
+  "name": "AREZ TALKING TOM",
+  "description": "یاریەکی ٣D واقیعی و خۆش بە زمانی کوردی سۆرانی - تۆم بە جلی کوردی لە ماڵێکی کوردی ڕەسەندا قسە دەکات، گۆرانی و هەڵپەڕکێ دەکات و لاسایی دەنگت دەکاتەوە.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
